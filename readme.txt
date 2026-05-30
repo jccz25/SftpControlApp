@@ -23,3 +23,4 @@ para saber el estatus: Get-Service sshd
 
 a mi no me funcionaba conectarme desde el celular, asi que agrege una nueva regla en el firewall
 New-NetFirewallRule -Name "OpenSSH" -DisplayName "OpenSSH" -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22
+cambio-- eliminar renglon
